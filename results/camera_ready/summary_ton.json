@@ -1,0 +1,47 @@
+{
+ "dataset": "ToN_IoT",
+ "group_dedup/binary/effect": {
+  "n": 3,
+  "mean_diff": 0.17898085210681036,
+  "ci_lo": 0.1089614252020115,
+  "ci_hi": 0.2490002790116092,
+  "sd_diff": 0.028186612430729813,
+  "d_z": 6.349853234285102,
+  "r_rb": 1.0,
+  "wilcoxon_p": 0.25,
+  "share_positive": 1.0
+ },
+ "group_dedup/multiclass/effect": {
+  "n": 3,
+  "mean_diff": 0.35564706976897204,
+  "ci_lo": 0.31261907232210173,
+  "ci_hi": 0.39867506721584234,
+  "sd_diff": 0.01732109989066825,
+  "d_z": 20.532591579855563,
+  "r_rb": 1.0,
+  "wilcoxon_p": 0.25,
+  "share_positive": 1.0
+ },
+ "standard/binary/effect": {
+  "n": 3,
+  "mean_diff": -0.13062562289487326,
+  "ci_lo": -0.14655404433071356,
+  "ci_hi": -0.11469720145903295,
+  "sd_diff": 0.006412052504454147,
+  "d_z": -20.37188915782175,
+  "r_rb": -1.0,
+  "wilcoxon_p": 0.25,
+  "share_positive": 0.0
+ },
+ "standard/multiclass/effect": {
+  "n": 3,
+  "mean_diff": 0.24811319274887222,
+  "ci_lo": 0.19521827876638423,
+  "ci_hi": 0.3010081067313602,
+  "sd_diff": 0.02129306830814689,
+  "d_z": 11.652298727372337,
+  "r_rb": 1.0,
+  "wilcoxon_p": 0.25,
+  "share_positive": 1.0
+ }
+}

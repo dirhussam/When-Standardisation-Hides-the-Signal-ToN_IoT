@@ -1,0 +1,8 @@
+numpy
+pandas
+scikit-learn
+scipy
+threadpoolctl
+matplotlib
+# optional, only for ACIT_PARTS=tabdl
+# torch
